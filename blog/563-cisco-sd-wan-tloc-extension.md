@@ -24,7 +24,7 @@ Then:
 * The router with the transport advertises its **TLOC**
 * The other router uses that TLOC via the **extension link**
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-63.png?resize=1450%2C1027&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-63.png?resize=1024%2C725&ssl=1)
 
 **WAN Edge 1**
 

@@ -11,7 +11,7 @@ In this lab, I wanted to analyze a very specific use case:
 
 What makes this lab interesting is that the DHCP client is connected through a **PPP serial interface**, not through a normal Ethernet LAN. That changes the behavior quite a bit.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-83.png?resize=1205%2C387&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-83.png?resize=1024%2C329&ssl=1)
 
 The **DHCP-Client router** should receive its IP address dynamically on **Serial0/0**.
 
@@ -74,7 +74,7 @@ On the DHCP-Router, we need a static route tothe DHCP-client configured, so that
 DHCP-Router#sh run | i ip route
 ip route 192.168.12.0 255.255.255.0 192.168.23.2
 ```
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-84.png?resize=1407%2C545&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-84.png?resize=1024%2C397&ssl=1)
 ```
 DHCP-Client#sh ip int brie
 Interface                  IP-Address      OK? Method Status                Protocol

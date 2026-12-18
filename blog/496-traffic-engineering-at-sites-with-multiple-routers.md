@@ -44,13 +44,13 @@ A route associated with a **higher-preference TLOC** is more likely to be select
 
 Traffic simulation from Site 1 to DC:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-35.png?resize=1900%2C678&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-35.png?resize=1024%2C365&ssl=1)
 
 In order to change the Path manually we can do it on the interface feature template with changing the Tloc preference. But we can do it in topology policy as well.
 
 I just Matched with the color list MPLS and then set the Action to accept with setting preference for the Tloc to 500. The default value is 0.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-44.png?resize=1908%2C916&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-44.png?resize=1024%2C492&ssl=1)
 ```
 viptela-policy:policy
  control-policy Hub-Spoke-Topology
@@ -131,8 +131,8 @@ apply-policy
 
 Now if we check with simulate flow:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-43.png?resize=1896%2C592&ssl=1)
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-45.png?resize=1888%2C707&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-43.png?resize=1024%2C320&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-45.png?resize=1024%2C383&ssl=1)
 
 In show sdwan omp routes, the flags **C**, **I**, and **R** help us understand the state of an OMP-learned route.  
 **C** means the route was **chosen** as the best path by OMP, **I** means it was **installed** into the routing table, and **R** means it was successfully **resolved** to a valid transport path (TLOC).  

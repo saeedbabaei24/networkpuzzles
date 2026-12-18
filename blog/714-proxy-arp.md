@@ -18,7 +18,7 @@ In this lab, we have two different subnets:
 
 All hosts must communicate with each other **without changing IP addresses**.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/04/grafik.png?resize=2263%2C816&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/04/grafik.png?resize=1024%2C369&ssl=1)
 
 Let’s say **PC 1 (172.16.0.1)** wants to reach **PC 3 (172.16.1.4)**.
 
