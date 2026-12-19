@@ -22,7 +22,7 @@ while still keeping the overlay scalable with DMVPN Phase 3.
 
 We have two independent DMVPN clouds:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-8.png?resize=893%2C1024&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-8.png?resize=976%2C1119&ssl=1)
 ###### MPLS Cloud
 
 ```

@@ -14,7 +14,7 @@ Normally, when we think about DNS, we think about dedicated DNS servers. But Cis
 
 The lab contains two DNS servers and two clients. One of the clients also works as a local DNS server for another client.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-85.png?resize=1024%2C476&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-85.png?resize=1468%2C683&ssl=1)
 
 The idea is simple:
 

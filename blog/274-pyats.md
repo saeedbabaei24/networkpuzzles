@@ -9,7 +9,7 @@ pyATSis a powerful network automation and testing framework designed to help net
 
 We use pyATS to make sure our network devices are configured correctly and consistently. It helps us configure and validate multiple devices in a very short time, instead of checking each one manually. With pyATS, we can easily detect whether configurations have changed and clearly see what exactly was modified. In addition, it allows us to run large-scale tests across the network, which is especially useful for validating changes before and after deployments.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-11.png?resize=1024%2C412&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-11.png?resize=1089%2C438&ssl=1)
 
 I installed pyATS with `pip install pyats[full]` at first.
 

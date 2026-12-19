@@ -163,7 +163,7 @@ If we look at the <https://github.com/nornir-automation/nornir_napalm/tree/maste
 ```
 from nornir_napalm.plugins.tasks import napalm_get
 ```
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-9.png?resize=1024%2C726&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-9.png?resize=1110%2C787&ssl=1)
 
 In this example we are going to get the interface info with napalm\_get:
 
@@ -310,7 +310,7 @@ def napalm_configure(
 
 Now we know how to read the data from the router, how we can write them into a file? we can use context manager but there is a function for that in nornir library:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-10.png?resize=1024%2C877&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-10.png?resize=1214%2C1040&ssl=1)
 ```
 from nornir import InitNornir
 from nornir_napalm.plugins.tasks import napalm_get

@@ -27,7 +27,7 @@ For a **shared services VPN**:
 
 We should make a Topology policy and export the routes to other vpns:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-66.png?resize=1024%2C325&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-66.png?resize=1896%2C602&ssl=1)
 
 **BUT** if we export **all routes of VPN 30** back to both VPN 10 and VPN 20 **without filtering**, and VPN 30 learns routes from both, then we can accidentally create **transit behavior**.
 
@@ -47,11 +47,11 @@ We can solve this problem with adding an atribute from Shared service vpn during
 
 Here I use Prefix-list for that:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-67.png?resize=1024%2C324&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-67.png?resize=1870%2C592&ssl=1)
 
 And the policy should be applied in inbound direction of vsmart:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-68.png?resize=1024%2C352&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-68.png?resize=1898%2C652&ssl=1)
 ```
 viptela-policy:policy
  control-policy Shared-Services

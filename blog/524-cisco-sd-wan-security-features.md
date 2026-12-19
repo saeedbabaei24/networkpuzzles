@@ -78,23 +78,23 @@ What it can do:
 
 We can use wizards about different Security features but I want to use Custom to see all features and settings:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-46.png?resize=1024%2C482&ssl=1)
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-47.png?resize=1024%2C495&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-46.png?resize=1864%2C877&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-47.png?resize=1885%2C912&ssl=1)
 
 For adding Firewall Policies, we need to define zones and the write rules which will be apply between zones:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-48.png?resize=1024%2C420&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-48.png?resize=1893%2C776&ssl=1)
 
 Define Zones:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-49.png?resize=1024%2C451&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-49.png?resize=1848%2C814&ssl=1)
 
 Zones can be vpns or interfaces.
 
 Adding rules:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-50.png?resize=1024%2C492&ssl=1)
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-51.png?resize=1024%2C505&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-50.png?resize=1897%2C912&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-51.png?resize=1880%2C928&ssl=1)
 ###### IDS / IPS
 
 ![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-60.png?resize=418%2C197&ssl=1)
@@ -112,7 +112,7 @@ Adding IDS/IPS improves security visibility and protection at branch or WAN edge
 
 In order to use IPS/IDS, we should add the  compatible security app hosting image file into the software repository.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-52.png?resize=1024%2C341&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-52.png?resize=1883%2C627&ssl=1)
 
 We have 3 layers of security in ips/ids. Every attack has a score. If it is high it is dangerous.
 
@@ -126,7 +126,7 @@ We can also add whit list signature list: if some signature is detected which is
 
 We should add our cisco credentials in vmanage that it can download the security signitures:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-61.png?resize=1024%2C471&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-61.png?resize=1892%2C871&ssl=1)
 ###### URL Filtering
 
 URL Filtering is used to control access to websites and web categories. This allows administrators to define what type of websites users are allowed or denied to access.
@@ -140,7 +140,7 @@ Allow only business-related access
 In branch environments, users often go directly to the internet.  
 URL filtering helps reduce risk and enforce acceptable use policies.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-54.png?resize=1024%2C501&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-54.png?resize=1895%2C927&ssl=1)
 ###### AMP (Advanced Malware Protection)
 
 AMP is focused on identifying and blocking malicious files or file-based threats.
@@ -155,7 +155,7 @@ Traditional access control alone is not enough. A user may still download a mali
 
 For example a branch user downloads a file from the internet. Even if the website itself is allowed, AMP can help identify whether the file is malicious.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-55.png?resize=1024%2C500&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-55.png?resize=1901%2C928&ssl=1)
 ###### DNS Security
 
 ![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-59.png?resize=458%2C323&ssl=1)
@@ -171,8 +171,8 @@ Why it is effective:
 
 In Cisco environments, This is often associated with security integrations such as Cisco Umbrella. We should have Umbrella token.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-56.png?resize=1024%2C505&ssl=1)
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-57.png?resize=1024%2C494&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-56.png?resize=1893%2C933&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-57.png?resize=1905%2C919&ssl=1)
 
 Cisco SD-WAN security policies are built as a layered model, where multiple security functions are applied sequentially to traffic. This allows organizations to combine access control, threat detection, and content filtering into a single unified policy.
 
@@ -241,4 +241,4 @@ policy
 
 After saving the security policy we can call it in device template, so that will be pushed with netconf to the device. If we use IPS/IDS the device will also download the security container image.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-58.png?resize=1024%2C496&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-58.png?resize=1914%2C928&ssl=1)
