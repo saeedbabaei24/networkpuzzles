@@ -58,9 +58,9 @@ We can map based on:
 * ACL
 * or policy
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-75.png?resize=1909%2C922&ssl=1)
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-77.png?resize=1905%2C911&ssl=1)
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-78.png?resize=1905%2C904&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-75.png?resize=1024%2C495&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-77.png?resize=1024%2C490&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-78.png?resize=1024%2C486&ssl=1)
 ###### Step 2 — Map Forwarding Classes to Hardware Queues
 
 Cisco SD-WAN uses **8 hardware queues (0–7)**.
@@ -76,7 +76,7 @@ Example:
 | Default | 7 |
 
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-76.png?resize=1904%2C917&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-76.png?resize=1024%2C493&ssl=1)
 ###### Step 3 — Configure Queue Behavior
 
 Each queue can be configured with:
@@ -96,7 +96,7 @@ Example:
 * Voice → LLQ (priority queue)
 * Other traffic → WRR
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-79.png?resize=1896%2C916&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-79.png?resize=1024%2C495&ssl=1)
 ###### Step 4 — Create QoS Map
 
 A **QoS Map** combines:
@@ -151,7 +151,7 @@ policy
 
 We should add the Policy to the edge device Template, after that we can use it on the interface:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-80.png?resize=1886%2C932&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-80.png?resize=1024%2C506&ssl=1)
 ```
   policy
 		   cloud-qos
@@ -197,7 +197,7 @@ We should add the Policy to the edge device Template, after that we can use it o
 
 QoS Map → WAN Interface
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-81.png?resize=1899%2C926&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-81.png?resize=1024%2C499&ssl=1)
 ```
 vpn 1
   interface ge0/1
