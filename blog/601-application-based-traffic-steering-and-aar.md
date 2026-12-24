@@ -17,11 +17,11 @@ here we are: matching **application** > setting **preferred TLOC(s)** [applying 
 
 IF application == X → use TLOC Y
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-69.png?resize=1024%2C499&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-69.png?resize=1909%2C931&ssl=1)
 
 We tell that enable the policy for the traffic when it is from service side:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-70.png?resize=1024%2C494&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-70.png?resize=1902%2C918&ssl=1)
 ```
 viptela-policy:policy
  data-policy _vpn10_APP-TE
@@ -197,15 +197,15 @@ That is what makes AAR dynamic.
 
 Define the SLA in lists section:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-72.png?resize=1024%2C478&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-72.png?resize=1904%2C888&ssl=1)
 
 In Centralized Policy> AAR policy:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-71.png?resize=1024%2C503&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-71.png?resize=1899%2C933&ssl=1)
 
 Save the policy:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-73.png?resize=1024%2C498&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-73.png?resize=1901%2C925&ssl=1)
 ```
 viptela-policy:policy
   sla-class Outlook-SLA-Class

@@ -13,7 +13,7 @@ I am using a test device in cisco sandbox. at first we need to enable the nx-api
 
 If I choose cli method and writ the cisco cli command It will make the request json rpc code and I also can send them to the device and see what is the result. As an example I used show interface status here:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/01/grafik-6.png?resize=1024%2C367&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/01/grafik-6.png?resize=2515%2C901&ssl=1)
 
 like postman we can have the python code for action:
 

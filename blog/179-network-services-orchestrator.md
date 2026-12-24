@@ -17,20 +17,20 @@ Here is a GUI of NSO which I reseved it from cisco sandbox. At first I select al
 
 All the configuration can be made through the CLI too.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-1.png?resize=1024%2C510&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-1.png?resize=2520%2C1255&ssl=1)
 
 In order to see the the config of the device we can just select the device from the the menu.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-4.png?resize=1024%2C508&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-4.png?resize=2052%2C1017&ssl=1)
 
 As an example I choose dist-rtr1 and I changed description and add secondary ip on one of the interfaces.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-3.png?resize=1024%2C497&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-3.png?resize=1956%2C950&ssl=1)
 
 In tools section there is a Commit manager which we can see our changes ,commit or revert them.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-5.png?resize=1024%2C380&ssl=1)![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-6.png?resize=1024%2C464&ssl=1)![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-7.png?resize=1024%2C478&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-5.png?resize=1891%2C702&ssl=1)![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-6.png?resize=1946%2C882&ssl=1)![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-7.png?resize=1207%2C563&ssl=1)
 
 We can load committed configuration and then edit or delete it. This can be selective that means only for some devices not all of them.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-8.png?resize=1024%2C554&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/02/grafik-8.png?resize=1873%2C1013&ssl=1)

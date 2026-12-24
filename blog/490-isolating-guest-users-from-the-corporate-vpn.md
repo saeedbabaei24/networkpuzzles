@@ -19,7 +19,7 @@ After defining the vpns in vpn list we can add our topology policy and also Vnp 
 
 I specified Prod vrfs here whcih means only vpn list Prod can be communicate with each other, the other vpns/vrfs are isolated.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-34.png?resize=1024%2C454&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-34.png?resize=1903%2C844&ssl=1)
 
 Policy:
 

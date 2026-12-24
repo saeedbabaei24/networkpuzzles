@@ -13,7 +13,7 @@ The goal is to provide hub redundancy while keeping the overlay simple.
 
 ##### Design Goal
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-7.png?resize=1024%2C963&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-7.png?resize=1216%2C1144&ssl=1)
 
 In this topology, The Corporation has two hub routers at the main site:
 
@@ -85,7 +85,7 @@ Remote site → R1 → R8R8 → R7 → Remote site
 
 This may create operational issues, especially if the path includes firewalls, QoS policies, monitoring tools, or stateful inspection.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-6.png?resize=974%2C1024&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-6.png?resize=1000%2C1051&ssl=1)
 
 The goal is to keep the return path symmetric.
 
@@ -287,7 +287,7 @@ First packet: R4 → R2 → R7 → R3 → R6Next packets: R4 → R2 → R3 → R
 
 With iBGP, both hubs can act as Route Reflectors.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-11.png?resize=1018%2C1024&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-11.png?resize=1047%2C1053&ssl=1)
 
 The spokes peer with both hubs:
 
@@ -402,7 +402,7 @@ R1/R7 = AS 100R2/R3 = AS 230
 
 
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-10.png?resize=1024%2C995&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-10.png?resize=1224%2C1189&ssl=1)
 
 Example with different spoke AS numbers:
 
@@ -413,7 +413,7 @@ R1/R7 = AS 100R2 = AS 200R3 = AS 300
 
 
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-9.png?resize=1016%2C1024&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-9.png?resize=1204%2C1213&ssl=1)
 
 If the spokes use different AS numbers, the hubs can use `alternate-as`:
 

@@ -296,7 +296,7 @@ cEdge01#request platform software sdwan vedge_cloud activate chassis-number X to
 
 Before onboarding the edge device dont forget to validate them in certification menu of vmanage.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-16.png?resize=1024%2C141&ssl=1)![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-15.png?resize=1024%2C495&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-16.png?resize=2516%2C347&ssl=1)![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-15.png?resize=2488%2C1202&ssl=1)
 ###### Common Pitfalls
 
 This section is gold for a blog—people love real issues.

@@ -21,7 +21,7 @@ That service node can be:
 
 On the edge device which is providing the service (here DC) we should configure the service in feature template of that vpn:
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-64.png?resize=1024%2C503&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-64.png?resize=1891%2C929&ssl=1)
 
 We have 2 options here:
 
@@ -35,7 +35,7 @@ We can also use tracking so the SD-WAN edge knows whether the firewall is reacha
 
 That way if the firewall dies, the service can be considered unavailable.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-65.png?resize=1024%2C470&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/03/grafik-65.png?resize=1890%2C867&ssl=1)
 ```
 viptela-policy:policy
  control-policy Fw-Service
