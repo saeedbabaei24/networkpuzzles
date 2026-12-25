@@ -81,18 +81,18 @@ Result:
 
 Using postman we can do the same thing easy. We just need to define the Authentication, Heders and payload. I also disabled the ssl-certification verification in setting.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/01/grafik.png?resize=1527%2C842&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/01/grafik.png?resize=1024%2C565&ssl=1)
 
 In postman we can also generate the code for example for python!
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/01/grafik-2.png?resize=1497%2C748&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/01/grafik-2.png?resize=1024%2C512&ssl=1)
 
 In this code we can see it is using request library.
 
 To create a new loopback we use POST with the json data format in body.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/01/grafik-3.png?resize=1506%2C742&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/01/grafik-3.png?resize=1024%2C505&ssl=1)
 
 It is possible to use environmental variable in post man. We need to add an environment at first with defined key, values. Then we can use them in body.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/01/grafik-4.png?resize=1487%2C750&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/01/grafik-4.png?resize=1024%2C516&ssl=1)

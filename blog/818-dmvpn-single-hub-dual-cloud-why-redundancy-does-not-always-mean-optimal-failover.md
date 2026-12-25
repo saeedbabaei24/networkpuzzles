@@ -23,7 +23,7 @@ In a dual-cloud design, the routing protocol, next-hop behavior, and NHRP operat
 
 In this topology, The Corporation has one main site and two remote sites.
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-4.png?resize=1336%2C981&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/05/image-4.png?resize=1024%2C752&ssl=1)
 
 |  | DMVPN Tunnel | Role |
 | --- | --- | --- |

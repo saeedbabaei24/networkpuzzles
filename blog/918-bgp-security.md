@@ -53,11 +53,11 @@ The result could simply be a loss of connectivity, but in more sophisticated att
 
 **Origin Hijack:**
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/07/image.webp?resize=1080%2C537&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/07/image.webp?resize=1024%2C509&ssl=1)
 
 **AS-Path Hijack:**
 
-![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/07/image-1.webp?resize=1080%2C705&ssl=1)
+![](https://i0.wp.com/networkpuzzles.com/wp-content/uploads/2026/07/image-1.webp?resize=1024%2C668&ssl=1)
 
 <https://blog.cloudflare.com/enforce-first-as-bgp>
 
